@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "files": {
+    "living_life_day_fixed.png": {
+      "sha256": "012ead6c665e79d1e72406e34959fe6f78919b7620480c82ac94487e6dbf97bf",
+      "bytes": 2366352,
+      "width": 1448,
+      "height": 1086,
+      "frames": 1
+    },
+    "living_blink.webp": {
+      "sha256": "58260e60ab85499f6f2866ad4de1e7764c310c9f48d67b47e73ea7abd9afa501",
+      "bytes": 1663306,
+      "width": 1448,
+      "height": 1086,
+      "frames": 5
+    },
+    "living_chew.webp": {
+      "sha256": "b8887618fb83c6f136cc405b5b6ae3bd5e8f4dc3607f12d0c224a47c206799db",
+      "bytes": 3345132,
+      "width": 1448,
+      "height": 1086,
+      "frames": 13
+    },
+    "bedroom_sleep_breathing_v2.webp": {
+      "sha256": "c0994ad270b5ef2af0eab018d5d3d9e197a486d967f718e7b177c96563c04797",
+      "bytes": 4474842,
+      "width": 1536,
+      "height": 1024,
+      "frames": 20
+    },
+    "salon_tea_steam.webp": {
+      "sha256": "979657e6ca26447030463db90343fc11dd259980263938ead29f2c0d0d138e63",
+      "bytes": 5349226,
+      "width": 1535,
+      "height": 1024,
+      "frames": 40
+    },
+    "salon_cup_lift.webp": {
+      "sha256": "97e0f2162199ce38b35bd57c3e5772dba8f7413224ed0ec143518406ee490cee",
+      "bytes": 3699984,
+      "width": 1535,
+      "height": 1024,
+      "frames": 13
+    },
+    "salon_christmas_twinkle.webp": {
+      "sha256": "58a0859e9419cec2519393c31fc8cd292267778b71e3f3f8fd350a1f6f28be0e",
+      "bytes": 4422802,
+      "width": 1448,
+      "height": 1086,
+      "frames": 24
+    }
+  }
+}
