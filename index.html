@@ -121,17 +121,19 @@ function refreshGuest(){const st=guestState();if(!currentGuestPhoto())closeGuest
 function isGift(e){return e?.id==='visit-06'||e?.id==='visit-07'}
 function showGift(e){
  if(!isGift(e)||e.ms>guestNow())return;
- const box=$('giftBox'), grid=$('giftGrid'),hint=$('giftHint');
+ const box=$('giftBox'),grid=$('giftGrid'),hint=$('giftHint');
  grid.replaceChildren();grid.className='';
- const house=e.id==='visit-06';
- $('giftTitle').textContent=house?'おちゃから、ちゃぴ子へ':'じんこから、ふたりへ';
- const tip='缶をタップすると大きく見られます。';
- hint.textContent=house?'窓辺の青い鳥と、夕暮れのお屋敷':tip;
- for(const [file,name] of house?[['house.webp','お屋敷の水彩画']]:[['chapiko.jpeg','ちゃぴ子へ'],['ocha.jpeg','おちゃへ']]){
+ const exchange=e.id==='visit-06';
+ $('giftTitle').textContent=exchange?'ふたりのプレゼント交換':'じんこから、ふたりへ';
+ const tip=exchange?'贈り物をタップすると大きく見られます。':'缶をタップすると大きく見られます。';
+ hint.textContent=tip;
+ const items=exchange?
+  [['house.webp','おちゃからちゃぴ子へ・お屋敷の水彩画'],['chapiko-to-ocha.png','ちゃぴ子からおちゃへ・星月のティーセット']]:
+  [['chapiko.jpeg','ちゃぴ子へ'],['ocha.jpeg','おちゃへ']];
+ for(const [file,name] of items){
   const img=new Image();img.alt=name;img.src='assets/gift-'+file;
-  if(house){grid.append(img);continue}
-  const b=document.createElement('button');b.type='button';b.append(img,name);grid.append(b);
-  b.onclick=()=>{const z=grid.classList.toggle('zoom');b.classList.toggle('picked',z);hint.textContent=z?'もう一度タップするとふたりの缶に戻ります。':tip};
+  const b=document.createElement('button');b.type='button';b.append(img,document.createTextNode(name));grid.append(b);
+  b.onclick=()=>{const z=grid.classList.toggle('zoom');b.classList.toggle('picked',z);hint.textContent=z?'もう一度タップすると一覧に戻ります。':tip};
  }
  box.showModal();
 }
